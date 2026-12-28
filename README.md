@@ -12,3 +12,9 @@ The game isn't signed with a paid Windows certificate, so Windows may warn you t
 choose **More info**, then **Run anyway**.
 
 It checks for a new version every time it starts. You can also use **Check for updates** on the menu.
+
+## Error reports
+
+If something goes wrong, the game sends its maker a report through [Sentry](https://sentry.io): the error, what the game was
+doing, the game's version and settings, and the Windows, browser and piano model. Sentry also works out a rough location (country
+and city) from the connection. Your name and files are never sent. To turn this off, untick **Send error reports** on the menu.
