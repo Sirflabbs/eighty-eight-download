@@ -6,7 +6,7 @@ A rhythm game you play on your own piano. Every correct note makes a piece of ma
 
 1. Put `EightyEight.exe` in a folder of its own, such as one on your Desktop, and double-click it.
 2. Connect your piano by USB and turn its own volume right down.
-3. The game finds your piano by itself. Choose a song, or add your own MIDI files, and click **Play**.
+3. The game finds your piano by itself. Choose a song, then click **Play**.
 
 The game isn't signed with a paid Windows certificate, so Windows may warn you the first time. If you trust this page,
 choose **More info**, then **Run anyway**.
