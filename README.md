@@ -13,6 +13,11 @@ choose **More info**, then **Run anyway**.
 
 It checks for a new version every time it starts. You can also use **Check for updates** in Settings.
 
+## Music
+
+The pieces are old enough to be free for everyone, or folk songs. The tune of *Mango Walk* follows the transcription by Clark
+Kimberling ([IMSLP](https://imslp.org), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)), shortened and with a new left hand.
+
 ## Error reports
 
 If something goes wrong, the game sends its maker a report through [Sentry](https://sentry.io): the error, what the game was
