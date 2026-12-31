@@ -17,6 +17,7 @@ It checks for a new version every time it starts. You can also use **Check for u
 
 The pieces are old enough to be free for everyone, or folk songs. The tune of *Mango Walk* follows the transcription by Clark
 Kimberling ([IMSLP](https://imslp.org), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)), shortened and with a new left hand.
+The notes of the Grade 2 pieces were read from scores typeset by the volunteers of the [Mutopia Project](https://www.mutopiaproject.org).
 
 ## Error reports
 
